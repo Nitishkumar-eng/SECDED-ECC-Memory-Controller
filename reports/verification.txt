@@ -1,0 +1,5 @@
+PASS host repair=156 double detected and preserved=2964
+PASS scrub repair, persistent UE, host overwrite and response backpressure
+PASS saturated host: 256 cycles, 193 stores, 31 scrub completions, 15 repairs
+PASS out-of-range syndrome guard
+PASS paired-upset sweep: 160 trials across 16 addresses

@@ -1,0 +1,2 @@
+SAT proof finished - no model found: SUCCESS!
+PASS: combinational SECDED miter is true for every 32-bit payload and both 6-bit fault indices

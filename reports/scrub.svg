@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 455" font-family="DejaVu Sans,sans-serif" fill="#e4eff9">
+<rect width="1140" height="455" rx="14" fill="#102236"/>
+<text x="30" y="38" font-size="22">Memory patrol   /   Correction and persistent double-bit fault</text>
+<text x="30" y="80" font-size="15">Cycle offset</text>
+<path d="M178 90v272" stroke="#32475d"/>
+<text x="190" y="80" font-size="15">0</text>
+<path d="M224 90v272" stroke="#32475d"/>
+<text x="236" y="80" font-size="15">1</text>
+<path d="M270 90v272" stroke="#32475d"/>
+<text x="282" y="80" font-size="15">2</text>
+<path d="M316 90v272" stroke="#32475d"/>
+<text x="328" y="80" font-size="15">3</text>
+<rect x="362" y="90" width="46" height="272" fill="#56dbc1" opacity=".13"/>
+<path d="M362 90v272" stroke="#32475d"/>
+<text x="374" y="80" font-size="15">4</text>
+<path d="M408 90v272" stroke="#32475d"/>
+<text x="420" y="80" font-size="15">5</text>
+<path d="M454 90v272" stroke="#32475d"/>
+<text x="466" y="80" font-size="15">6</text>
+<path d="M500 90v272" stroke="#32475d"/>
+<text x="512" y="80" font-size="15">7</text>
+<path d="M546 90v272" stroke="#32475d"/>
+<text x="558" y="80" font-size="15">8</text>
+<path d="M592 90v272" stroke="#32475d"/>
+<text x="604" y="80" font-size="15">9</text>
+<path d="M638 90v272" stroke="#32475d"/>
+<text x="650" y="80" font-size="15">10</text>
+<path d="M684 90v272" stroke="#32475d"/>
+<text x="696" y="80" font-size="15">11</text>
+<rect x="730" y="90" width="46" height="272" fill="#ffa45b" opacity=".13"/>
+<path d="M730 90v272" stroke="#32475d"/>
+<text x="742" y="80" font-size="15">12</text>
+<path d="M776 90v272" stroke="#32475d"/>
+<text x="788" y="80" font-size="15">13</text>
+<path d="M822 90v272" stroke="#32475d"/>
+<text x="834" y="80" font-size="15">14</text>
+<path d="M868 90v272" stroke="#32475d"/>
+<text x="880" y="80" font-size="15">15</text>
+<rect x="914" y="90" width="46" height="272" fill="#ffa45b" opacity=".13"/>
+<path d="M914 90v272" stroke="#32475d"/>
+<text x="926" y="80" font-size="15">16</text>
+<path d="M960 90v272" stroke="#32475d"/>
+<text x="972" y="80" font-size="15">17</text>
+<path d="M1006 90v272" stroke="#32475d"/>
+<text x="1018" y="80" font-size="15">18</text>
+<path d="M1052 90v272" stroke="#32475d"/>
+<text x="1064" y="80" font-size="15">19</text>
+<text x="30" y="117" font-size="15">rsp_valid</text>
+<path d="M178 121 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M224 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M270 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M316 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M362 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M408 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M454 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M500 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M546 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M592 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M638 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M684 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M730 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M776 101 V121h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M822 121 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M868 101 V121h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M914 121 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M960 101 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1006 101 V121h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1052 121 V101h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<text x="30" y="155" font-size="15">scrub_done</text>
+<path d="M178 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M224 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M270 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M316 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M362 159 V139h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M408 139 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M454 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M500 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M546 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M592 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M638 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M684 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M730 159 V139h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M776 139 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M822 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M868 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M914 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M960 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1006 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1052 159 V159h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<text x="30" y="193" font-size="15">event_ce</text>
+<path d="M178 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M224 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M270 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M316 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M362 197 V177h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M408 177 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M454 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M500 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M546 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M592 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M638 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M684 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M730 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M776 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M822 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M868 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M914 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M960 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1006 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<path d="M1052 197 V197h46" stroke="#50d7c0" fill="none" stroke-width="2.5"/>
+<text x="30" y="231" font-size="15">event_ue</text>
+<path d="M178 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M224 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M270 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M316 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M362 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M408 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M454 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M500 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M546 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M592 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M638 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M684 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M730 235 V215h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M776 215 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M822 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M868 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M914 235 V215h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M960 215 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M1006 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M1052 235 V235h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<text x="30" y="269" font-size="15">rsp_ue</text>
+<path d="M178 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M224 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M270 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M316 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M362 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M408 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M454 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M500 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M546 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M592 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M638 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M684 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M730 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M776 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M822 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M868 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M914 273 V253h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M960 253 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M1006 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<path d="M1052 273 V273h46" stroke="#ffb477" fill="none" stroke-width="2.5"/>
+<text x="30" y="307" font-size="15">ce_count</text>
+<text x="194" y="307" font-size="15">0</text>
+<text x="240" y="307" font-size="15">0</text>
+<text x="286" y="307" font-size="15">0</text>
+<text x="332" y="307" font-size="15">0</text>
+<text x="378" y="307" font-size="15">1</text>
+<text x="424" y="307" font-size="15">1</text>
+<text x="470" y="307" font-size="15">1</text>
+<text x="516" y="307" font-size="15">1</text>
+<text x="562" y="307" font-size="15">1</text>
+<text x="608" y="307" font-size="15">1</text>
+<text x="654" y="307" font-size="15">1</text>
+<text x="700" y="307" font-size="15">1</text>
+<text x="746" y="307" font-size="15">1</text>
+<text x="792" y="307" font-size="15">1</text>
+<text x="838" y="307" font-size="15">1</text>
+<text x="884" y="307" font-size="15">1</text>
+<text x="930" y="307" font-size="15">1</text>
+<text x="976" y="307" font-size="15">1</text>
+<text x="1022" y="307" font-size="15">1</text>
+<text x="1068" y="307" font-size="15">1</text>
+<text x="30" y="345" font-size="15">ue_count</text>
+<text x="194" y="345" font-size="15">0</text>
+<text x="240" y="345" font-size="15">0</text>
+<text x="286" y="345" font-size="15">0</text>
+<text x="332" y="345" font-size="15">0</text>
+<text x="378" y="345" font-size="15">0</text>
+<text x="424" y="345" font-size="15">0</text>
+<text x="470" y="345" font-size="15">0</text>
+<text x="516" y="345" font-size="15">0</text>
+<text x="562" y="345" font-size="15">0</text>
+<text x="608" y="345" font-size="15">0</text>
+<text x="654" y="345" font-size="15">0</text>
+<text x="700" y="345" font-size="15">0</text>
+<text x="746" y="345" font-size="15">1</text>
+<text x="792" y="345" font-size="15">1</text>
+<text x="838" y="345" font-size="15">1</text>
+<text x="884" y="345" font-size="15">1</text>
+<text x="930" y="345" font-size="15">2</text>
+<text x="976" y="345" font-size="15">2</text>
+<text x="1022" y="345" font-size="15">2</text>
+<text x="1068" y="345" font-size="15">2</text>
+<text x="30" y="399" font-size="16">+4   Repair word 0                 +12   Flag word 1, preserve its bits                 +16   Host reads word 1 again</text>
+<text x="30" y="430" font-size="15">Offset 0 = cycle 15839    /    CE = corrected error    /    UE = uncorrectable error</text>
+</svg>

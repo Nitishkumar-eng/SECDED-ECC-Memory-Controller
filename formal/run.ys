@@ -1,0 +1,7 @@
+read_verilog -sv rtl/codec.sv formal/proof.sv
+prep -top proof -flatten
+opt -full
+sat -verify -set data 0 -prove ok 1 -show-inputs -timeout 60
+techmap
+opt -full
+write_json build/proof.json

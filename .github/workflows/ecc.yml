@@ -1,0 +1,57 @@
+name: ECC reliability
+on:
+  push:
+    paths-ignore: ['README.md']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fault-campaign:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install verilator==5.48.0
+          make lint test
+          grep ^PASS build/test.log | diff -u reports/verification.txt -
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fault-campaign
+          path: |
+            build/*.vcd
+            build/*.csv
+            build/*.svg
+            build/test.log
+  proof-and-synthesis:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install dd==0.6.0
+          docker run --rm -v "$PWD:/project" -w /project debian:trixie bash -ec '
+            apt-get update
+            apt-get install -y make yosys=0.52-2
+            make synth
+            yosys -ql build/formal.log formal/run.ys'
+          grep -F 'SAT proof' build/formal.log > proof-results.txt
+          python3 formal/check.py >> proof-results.txt
+          diff -u reports/formal.txt proof-results.txt
+          grep 'Number of cells:' build/synth.log | tail -1 | diff - <(grep 'Number of cells:' reports/synthesis.txt | tail -1)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: proof-and-synthesis
+          path: |
+            build/*.log
+            build/proof.json
+            proof-results.txt

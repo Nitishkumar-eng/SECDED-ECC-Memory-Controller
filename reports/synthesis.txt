@@ -1,0 +1,31 @@
+=== design hierarchy ===
+
+   ecc_memory                        1
+     ecc_decode                      1
+       ecc_checks                    1
+     ecc_encode                      1
+       ecc_checks                    1
+
+   Number of wires:               1479
+   Number of wire bits:          22689
+   Number of public wires:         323
+   Number of public wire bits:   10932
+   Number of ports:                 39
+   Number of port bits:            499
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:              21685
+     $_AND_                        791
+     $_DFFE_PP_                  10023
+     $_MUX_                      10210
+     $_NOT_                         82
+     $_OR_                         116
+     $_SDFFE_PP0N_                   7
+     $_SDFFE_PP0P_                 138
+     $_SDFF_PP0_                     5
+     $_XOR_                        313
+
+End of script. Logfile hash: 8f8d834afd, CPU: user 4.51s system 0.18s, MEM: 67.25 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 21% 18x opt_dff (0 sec), 19% 28x opt_expr (0 sec), ...
