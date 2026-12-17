@@ -1,7 +1,9 @@
-# SECDED ECC memory controller
+# ![SECDED ECC memory controller · 2,964 double errors detected](docs/overview.svg)
 
-[![ECC reliability](https://github.com/Nitishkumar-eng/SECDED-ECC-Memory-Controller/actions/workflows/ecc.yml/badge.svg)](https://github.com/Nitishkumar-eng/SECDED-ECC-Memory-Controller/actions/workflows/ecc.yml)
-[![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+[![ECC reliability](https://github.com/Nitishkumar-eng/SECDED-ECC-Memory-Controller/actions/workflows/ecc.yml/badge.svg)](https://github.com/Nitishkumar-eng/SECDED-ECC-Memory-Controller/actions/workflows/ecc.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[Can a scrub prevent two upsets from accumulating?](#fault-injection-results)**  
+[Scrubbing](#datapath) · [Run locally](#reproduce) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 A single-port SystemVerilog memory controller protects 32-bit words with six Hamming checks and one overall parity bit. It corrects a single error on read, repairs latent errors during scheduled scrubs and flags double errors without overwriting the damaged word.
 
